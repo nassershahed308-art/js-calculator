@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="calc">
+      <div class="title">JAVASCRIPT CALCULATOR</div>
+      <input type="text" id="display" value="0" readonly>
+
+      <div class="buttons">
+        <button type="button" class="clear" onclick="clearCalc()">C</button>
+        <button type="button" class="del" onclick="deleteLast()" aria-label="Delete">⌫</button>
+        <button type="button" class="op" onclick="percentCalc()">%</button>
+        <button type="button" class="op" onclick="setOp('/')">÷</button>
+
+        <button type="button" onclick="addNum('7')">7</button>
+        <button type="button" onclick="addNum('8')">8</button>
+        <button type="button" onclick="addNum('9')">9</button>
+        <button type="button" class="op" onclick="setOp('*')">×</button>
+
+        <button type="button" onclick="addNum('4')">4</button>
+        <button type="button" onclick="addNum('5')">5</button>
+        <button type="button" onclick="addNum('6')">6</button>
+        <button type="button" class="op" onclick="setOp('-')">-</button>
+
+        <button type="button" onclick="addNum('1')">1</button>
+        <button type="button" onclick="addNum('2')">2</button>
+        <button type="button" onclick="addNum('3')">3</button>
+        <button type="button" class="op" onclick="setOp('+')">+</button>
+
+        <button type="button" class="zero" onclick="addNum('0')">0</button>
+        <button type="button" onclick="addNum('.')">.</button>
+        <button type="button" class="eq" onclick="calculate()">=</button>
+      </div>
+    </div>
+
+    <div class="shortcuts">
+      <h3>Keyboard Shortcuts</h3>
+      <p>
+        Use 0-9 for numbers, + - * / for operators, Enter or = to calculate,
+        Escape to clear, Backspace to delete.
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
